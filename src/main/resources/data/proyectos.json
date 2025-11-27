@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "Sistema de Pedidos",
+    "descripcion": "Proyecto para gestionar pedidos.",
+    "fechaInicio": "2025-01-01",
+    "fechaFin": "2025-03-01",
+    "usuarioId": 1
+  },
+  {
+    "nombre": "App de Tareas",
+    "descripcion": "Aplicación móvil para tareas.",
+    "fechaInicio": "2025-02-10",
+    "fechaFin": "2025-04-10",
+    "usuarioId": 2
+  }
+]

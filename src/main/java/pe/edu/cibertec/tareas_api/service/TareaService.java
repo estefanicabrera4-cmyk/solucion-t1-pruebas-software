@@ -47,7 +47,7 @@ public class TareaService {
         return tareaRepository.findByPrioridad(prioridad);
     }
 
-    public Tarea crear(Tarea tarea) {
+    public Tarea crear(long l, Tarea tarea) {
         if (!ESTADOS_VALIDOS.contains(tarea.getEstado())) {
             throw new RuntimeException("Estado inválido. Debe ser: PENDIENTE, EN_PROGRESO o COMPLETADA");
         }

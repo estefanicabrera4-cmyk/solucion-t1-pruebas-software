@@ -42,7 +42,7 @@ public class ProyectoController {
     @PostMapping
     public ResponseEntity<Proyecto> crear(@Valid @RequestBody Proyecto proyecto) {
         try {
-            Proyecto nuevoProyecto = proyectoService.crear(proyecto);
+            Proyecto nuevoProyecto = proyectoService.crear(1L, proyecto);
             return ResponseEntity.status(HttpStatus.CREATED).body(nuevoProyecto);
         } catch (RuntimeException e) {
             return ResponseEntity.badRequest().build();

@@ -1,0 +1,16 @@
+[
+  {
+    "titulo": "Diseñar base de datos",
+    "descripcion": "Crear el modelo ER del sistema",
+    "estado": "PENDIENTE",
+    "prioridad": "ALTA",
+    "proyectoId": 1
+  },
+  {
+    "titulo": "Implementar login",
+    "descripcion": "Autenticación con JWT",
+    "estado": "EN_PROGRESO",
+    "prioridad": "MEDIA",
+    "proyectoId": 2
+  }
+]

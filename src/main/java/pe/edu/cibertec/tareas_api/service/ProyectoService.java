@@ -35,7 +35,7 @@ public class ProyectoService {
         return proyectoRepository.findByUsuarioId(usuarioId);
     }
 
-    public Proyecto crear(Proyecto proyecto) {
+    public Proyecto crear(long l, Proyecto proyecto) {
         if (proyecto.getFechaFin().isBefore(proyecto.getFechaInicio())) {
             throw new RuntimeException("La fecha de fin debe ser mayor a la fecha de inicio");
         }

@@ -52,7 +52,7 @@ public class TareaController {
     @PostMapping
     public ResponseEntity<Tarea> crear(@Valid @RequestBody Tarea tarea) {
         try {
-            Tarea nuevaTarea = tareaService.crear(tarea);
+            Tarea nuevaTarea = tareaService.crear(1L, tarea);
             return ResponseEntity.status(HttpStatus.CREATED).body(nuevaTarea);
         } catch (RuntimeException e) {
             return ResponseEntity.badRequest().build();
